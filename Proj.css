@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+}
+
+nav {
+    background-color: #131921;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav h2 {
+    color: #ff9900;
+}
+
+nav input {
+    width: 40%;
+    padding: 10px;
+    border: none;
+}
+
+button {
+    background-color: #ffcc00;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.menu {
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+.banner {
+    background-color: #2874f0;
+    color: white;
+    text-align: center;
+    padding: 50px;
+    margin: 15px;
+}
+
+.banner h1 {
+    margin-bottom: 15px;
+}
+
+.banner p {
+    margin-bottom: 20px;
+}
+
+.heading {
+    text-align: center;
+    margin: 30px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.card h3 {
+    margin: 10px;
+}
+
+.card p {
+    color: green;
+    margin: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.categories div {
+    background-color: white;
+    width: 250px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.categories p {
+    color: green;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: #131921;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 10px;
+}
